@@ -1,0 +1,54 @@
+<main class="container">
+
+    <header>
+        <h1>Reuof's Timer</h1>
+        <h3>"اللهم افتح علي فتوح العارفين، وعلّمني ما ينفعني، وانفعني بما علّمتني، وزدني علمًا، وفهمًا، وحكمة."</h3>
+        <p>Reminder for today</p>
+        <p>توك صغير السِّن و العمر ما شاب و إن فات شيء اليوم ؟ بكرة تجيبه</p>
+    </header>
+<link rel="stylesheet" href="style.css">
+    <section class="timer-card">
+        <h2>Focus Timer</h2>
+
+        <label for="minutes">Choose your time (minutes)</label>
+        <input type="number" id="minutes" min="1" placeholder="Enter minutes">
+
+        <div id="timer">00:00</div>
+
+        <div class="buttons">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+    </section>
+
+    <section class="tasks-card">
+        <h2>My Tasks</h2>
+
+        <div class="add-task">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Write a new task..."
+            >
+            <button id="addBtn">Add +</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p id="emptyTasks">No tasks yet. Add your first task!</p>
+    </section>
+
+    <section class="progress-card">
+        <h2>Completed Tasks ✓</h2>
+
+        <p>Completed: <span id="completedCount">0</span></p>
+
+        <ul id="completedList"></ul>
+
+        <p id="emptyCompleted">No completed tasks yet.</p>
+    </section>
+
+</main>
+
+<script src="script.js"></script>

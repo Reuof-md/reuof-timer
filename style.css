@@ -1,0 +1,165 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+background: #f4f7f2;
+color: #293b31;
+min-height: 100vh;
+padding: 40px 20px;
+}
+.container {
+max-width: 650px;
+margin: auto;
+}
+header {
+text-align: center;
+margin-bottom: 35px;
+}
+header h1 {
+font-size: 34px;
+color: #47765a;
+margin-bottom: 8px;
+}
+header p {
+color: #849187;
+}
+section {
+background: white;
+padding: 25px;
+border-radius: 18px;
+margin-bottom: 20px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+h2 {
+font-size: 20px;
+margin-bottom: 20px;
+color: #365b43;
+}
+label {
+display: block;
+font-size: 13px;
+color: #718078;
+margin-bottom: 8px;
+}
+input {
+width: 100%;
+padding: 13px;
+border: 1px solid #dce5dc;
+border-radius: 10px;
+font-size: 15px;
+outline: none;
+}
+input:focus {
+border-color: #6b9b79;
+}
+#minutes {
+margin-bottom: 18px;
+}
+#timer {
+text-align: center;
+font-size: 65px;
+font-weight: bold;
+color: #548866;
+margin: 25px 0;
+}
+.buttons {
+display: flex;
+gap: 10px;
+}
+button {
+border: none;
+padding: 12px 18px;
+border-radius: 10px;
+background: #e6efe7;
+color: #47765a;
+font-size: 14px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.2s;
+}
+button:hover {
+opacity: 0.85;
+}
+#startBtn {
+background: #548866;
+color: white;
+flex: 1;
+}
+.add-task {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+.add-task input {
+flex: 1;
+min-width: 0;
+}
+#addBtn {
+background: #548866;
+color: white;
+}
+ul {
+list-style: none;
+}
+.task-item {
+display: flex;
+align-items: center;
+gap: 10px;
+background: #f5f8f4;
+padding: 13px;
+border-radius: 10px;
+margin-bottom: 9px;
+}
+.task-item input[type="checkbox"] {
+width: 18px;
+height: 18px;
+accent-color: #548866;
+cursor: pointer;
+}
+.task-item span {
+flex: 1;
+overflow-wrap: anywhere;
+}
+.delete-btn {
+background: #f7e9e7;
+color: #a35b50;
+padding: 7px 10px;
+}
+#completedList .task-item {
+background: #edf5ed;
+color: #548866;
+}
+#emptyTasks,
+#emptyCompleted {
+color: #9aa69d;
+font-size: 14px;
+text-align: center;
+padding: 10px;
+}
+.progress-card p {
+color: #718078;
+margin-bottom: 15px;
+}
+@media (max-width: 480px) {
+body {
+padding: 25px 15px;
+}
+header h1 {
+    font-size: 27px;
+}
+
+#timer {
+    font-size: 55px;
+}
+
+section {
+    padding: 20px;
+}
+
+.add-task {
+    flex-wrap: wrap;
+}
+}
